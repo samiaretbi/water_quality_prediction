@@ -1,0 +1,32 @@
+CART Decision Tree (Classifier) rules
+Accuracy (test): 0.634
+AUC (test): 0.581
+
+|--- Sulfate <= 260.920
+|   |--- Solids <= 28017.615
+|   |   |--- class: 0
+|   |--- Solids >  28017.615
+|   |   |--- class: 1
+|--- Sulfate >  260.920
+|   |--- Sulfate <= 387.857
+|   |   |--- Sulfate <= 294.785
+|   |   |   |--- ph <= 6.549
+|   |   |   |   |--- class: 0
+|   |   |   |--- ph >  6.549
+|   |   |   |   |--- class: 1
+|   |   |--- Sulfate >  294.785
+|   |   |   |--- Hardness <= 139.524
+|   |   |   |   |--- class: 1
+|   |   |   |--- Hardness >  139.524
+|   |   |   |   |--- class: 0
+|   |--- Sulfate >  387.857
+|   |   |--- Chloramines <= 7.893
+|   |   |   |--- ph <= 6.808
+|   |   |   |   |--- class: 1
+|   |   |   |--- ph >  6.808
+|   |   |   |   |--- class: 0
+|   |   |--- Chloramines >  7.893
+|   |   |   |--- Trihalomethanes <= 69.512
+|   |   |   |   |--- class: 1
+|   |   |   |--- Trihalomethanes >  69.512
+|   |   |   |   |--- class: 1
